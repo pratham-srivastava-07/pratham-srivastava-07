@@ -38,5 +38,8 @@ I enjoy working close to the metal—building high-throughput services, real-tim
 - [**notification-system**](https://github.com/pratham-srivastava-07/notification-system) – An event-driven notification platform built with TypeScript, Kafka, and PostgreSQL that ingests events via API and dispatches them across multiple channels (email, SMS, webhooks). Workers consume Kafka topics independently with Redis-backed rate limiting, retries, and a Next.js dashboard for delivery observability.
 
 - [**realtime-collaboration-engine**](https://github.com/pratham-srivastava-07/realtime-collaboration-engine) – A distributed, event-sourced backend for real-time multiplayer collaboration (Figma/Notion), built with Node.js, TypeScript, PostgreSQL, and Redis. Features an immutable operation log with replay and snapshot recovery, WebSocket presence tracking, JWT auth, and Yjs-powered CRDT sync, showcased via a multiplayer Kanban board demo.
+
+- [**llmtail**](https://github.com/pratham-srivastava-07/llmtail) – A Rust terminal chat that streams Ollama and Gemini replies token by token, built on Tokio and reqwest. It includes a hand-written SSE parser and NDJSON decoder that buffer bytes so split chunks and multi-byte UTF-8 never break. Tested offline with wiremock and an end-to-end stdout streaming test, plus live Gemini evals, latency benchmarks, and CI on Linux, Windows, and macOS
+
 ---
 
