@@ -1,16 +1,6 @@
 <!-- <img width="1057" height="318" alt="pratham" src="https://github.com/user-attachments/assets/636892e6-0736-4f31-973e-89434dddde49" /> -->
 
-
-## Pratham Srivastava
 ## Software Engineer | Distributed Systems
-
-Currently deep-diving into:
-
-Systems programming with Rust (memory safety, async runtimes, concurrency primitives)
-Distributed systems & backend infrastructure
-Web3 & Solana ecosystem
-
-I enjoy working close to the metal—building high-throughput services, real-time systems, and performance-critical backends.
 
 📫 prathamrajsri2003@gmail.com
 
